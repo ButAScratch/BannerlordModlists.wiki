@@ -21,5 +21,6 @@
 - In the top left of MO2, click the icon with two arrows making a circle.
 - From there, click `Create new instance`. Then click `Create a global instance`.
 - After that, select Bannerlord, then name it something you can use to identify that particular mod list.
+- Click `Show Advanced Options` and switch the Downloads directory to the downloads folder of your first modlist. (It will look something like `E:\SSD Modding\Bannerlord Mod Lists\YourModList\downloads`).
 - Select the location to be a new folder inside of the Bannerlord Mod Lists folder you created, and give that folder the same name you gave the instance in the last step.
 - From now on, click that same icon with the arrows making a circle to switch between your modlists.
