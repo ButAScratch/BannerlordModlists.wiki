@@ -24,3 +24,18 @@
 - Click `Show Advanced Options` and switch the Downloads directory to the downloads folder of your first modlist. (It will look something like `E:\SSD Modding\Bannerlord Mod Lists\YourModList\downloads`).
 - Select the location to be a new folder inside of the Bannerlord Mod Lists folder you created, and give that folder the same name you gave the instance in the last step.
 - From now on, click that same icon with the arrows making a circle to switch between your modlists.
+
+### How to update a mod through MO2
+
+- To check your installed mods for updates, right click on any mod in the left pane, select `All Mods` then `Check for updates`. MO2 will then only show you the mods that have an available update.
+- Visit the Nexus page for the mod (Can be done by right clicking on mod that needs updating) and download the new version through MO2. Then install it, and click `Replace` if it prompts you. If it does not prompt you, right click on the old version of the mod and select `Remove Mod...`.
+
+
+### How to install a minor patch using MO2
+
+- I'll use Detailed Character Creation as an example. To install the `Body sliders and additional customization` patch for DCC, you would first download and install the mod's main file. Then download the patch.
+- In the left pane of MO2 right click on the mod you're trying to patch, then click `Open in Explorer.` Go back into MO2, and start installing the patch. Click `Manual` if it gives you the option.
+- This is where things can change depending on the mod. If MO2 is saying `The content of <modules> does not look valid.` in the prompt, ignore it. Expand the file tree inside of the box.
+- Look back at the original mod's file tree that you opened before. You want to make the patch's tree inside of MO2 match the original's as if <modules> was your `mods` folder in the MO2 structure.
+- So in the case of Detailed Character creation, the path of the original mod is `...\mods\Detailed Character Creation`. This means we would want to right click on `Modules` inside of the MO2 prompt, and click `Set as <modules> directory`. This will bring `zzCharacterCreation` to the very top of the tree, and will allow it to overwrite the original files.
+- Click `OK`, then `Ignore`, then `Merge`.
